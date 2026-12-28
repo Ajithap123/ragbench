@@ -1,0 +1,211 @@
+[
+  {
+    "query_id": "q01",
+    "query": "How does Raft prevent split votes during leader election?",
+    "relevant_doc_ids": [
+      "distributed_consensus"
+    ],
+    "expected_keywords": [
+      "randomized",
+      "election timeout",
+      "150ms"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q02",
+    "query": "What stops an isolated Raft leader from committing stale writes during a network partition?",
+    "relevant_doc_ids": [
+      "distributed_consensus"
+    ],
+    "expected_keywords": [
+      "quorum",
+      "majority",
+      "split-brain"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q03",
+    "query": "How do LSM-Trees avoid reading every SSTable on disk for a missing key?",
+    "relevant_doc_ids": [
+      "database_indexing"
+    ],
+    "expected_keywords": [
+      "bloom filter",
+      "sstable",
+      "false negatives"
+    ],
+    "category": "exact"
+  },
+  {
+    "query_id": "q04",
+    "query": "Why do B+Tree databases use a Write-Ahead Log?",
+    "relevant_doc_ids": [
+      "database_indexing"
+    ],
+    "expected_keywords": [
+      "wal",
+      "durability",
+      "crash recovery"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q05",
+    "query": "What constant k is typically used in Reciprocal Rank Fusion to blend BM25 and dense search?",
+    "relevant_doc_ids": [
+      "rag_architecture"
+    ],
+    "expected_keywords": [
+      "k=60",
+      "rrf",
+      "bm25"
+    ],
+    "category": "exact"
+  },
+  {
+    "query_id": "q06",
+    "query": "How does Maximal Marginal Relevance improve retrieved context quality?",
+    "relevant_doc_ids": [
+      "rag_architecture"
+    ],
+    "expected_keywords": [
+      "mmr",
+      "redundancy",
+      "lambda"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q07",
+    "query": "Why does Cilium eBPF outperform iptables kube-proxy in large Kubernetes clusters?",
+    "relevant_doc_ids": [
+      "kubernetes_networking"
+    ],
+    "expected_keywords": [
+      "ebpf",
+      "iptables",
+      "o(1)"
+    ],
+    "category": "exact"
+  },
+  {
+    "query_id": "q08",
+    "query": "How does Kubernetes Gateway API separate infrastructure roles from routing rules?",
+    "relevant_doc_ids": [
+      "kubernetes_networking"
+    ],
+    "expected_keywords": [
+      "gatewayclass",
+      "httproute",
+      "canary"
+    ],
+    "category": "exact"
+  },
+  {
+    "query_id": "q09",
+    "query": "What techniques mitigate a cache stampede when a hot Redis key expires?",
+    "relevant_doc_ids": [
+      "caching_strategies"
+    ],
+    "expected_keywords": [
+      "singleflight",
+      "xfetch",
+      "stampede"
+    ],
+    "category": "exact"
+  },
+  {
+    "query_id": "q10",
+    "query": "How do you prevent cache avalanche when many keys expire simultaneously?",
+    "relevant_doc_ids": [
+      "caching_strategies"
+    ],
+    "expected_keywords": [
+      "jitter",
+      "ttl",
+      "avalanche"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q11",
+    "query": "How does PKCE protect OAuth 2.0 authorization codes from interception?",
+    "relevant_doc_ids": [
+      "oauth_jwt_security"
+    ],
+    "expected_keywords": [
+      "code_verifier",
+      "sha-256",
+      "code_challenge"
+    ],
+    "category": "exact"
+  },
+  {
+    "query_id": "q12",
+    "query": "Why should JWT access tokens be short-lived and stored in HttpOnly cookies?",
+    "relevant_doc_ids": [
+      "oauth_jwt_security"
+    ],
+    "expected_keywords": [
+      "revoked",
+      "httponly",
+      "xss"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q13",
+    "query": "Where are Bloom filters used to eliminate unnecessary lookups across storage engines and caches?",
+    "relevant_doc_ids": [
+      "database_indexing",
+      "caching_strategies"
+    ],
+    "expected_keywords": [
+      "bloom filter",
+      "sstable",
+      "penetration"
+    ],
+    "category": "multi-hop"
+  },
+  {
+    "query_id": "q14",
+    "query": "Compare write amplification in storage engines with latency and chunk size trade-offs in RAG indexing.",
+    "relevant_doc_ids": [
+      "database_indexing",
+      "rag_architecture"
+    ],
+    "expected_keywords": [
+      "chunk size",
+      "compaction"
+    ],
+    "category": "multi-hop"
+  },
+  {
+    "query_id": "q15",
+    "query": "What metrics measure offline retrieval ranking quality and tail speed in RAG evaluation?",
+    "relevant_doc_ids": [
+      "rag_architecture"
+    ],
+    "expected_keywords": [
+      "recall@k",
+      "ndcg@k",
+      "p95"
+    ],
+    "category": "conceptual"
+  },
+  {
+    "query_id": "q16",
+    "query": "What happens during MemTable flush and background compaction in RocksDB or Cassandra?",
+    "relevant_doc_ids": [
+      "database_indexing"
+    ],
+    "expected_keywords": [
+      "memtable",
+      "sstable",
+      "tombstones"
+    ],
+    "category": "exact"
+  }
+]

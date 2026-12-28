@@ -1,0 +1,44 @@
+{
+  "corpus_dir": "examples/corpus",
+  "eval_file": "examples/eval_queries.json",
+  "grid": {
+    "chunkers": [
+      "fixed",
+      "recursive",
+      "sentence",
+      "markdown"
+    ],
+    "chunk_sizes": [
+      80,
+      140
+    ],
+    "overlap_ratio": 0.15,
+    "embedders": [
+      "local-hash-256",
+      "sim-openai-small",
+      "sim-openai-large"
+    ],
+    "retrievers": [
+      "dense",
+      "bm25",
+      "hybrid_rrf",
+      "mmr"
+    ],
+    "top_k": [
+      4
+    ],
+    "retriever_params": {
+      "bm25": {
+        "k1": 1.5,
+        "b": 0.75
+      },
+      "hybrid_rrf": {
+        "rrf_k": 60,
+        "alpha": 0.55
+      },
+      "mmr": {
+        "lambda_mult": 0.65
+      }
+    }
+  }
+}
