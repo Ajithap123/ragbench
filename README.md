@@ -35,7 +35,7 @@ flowchart LR
 
 ```bash
 # 1. Clone and install in editable mode
-git clone https://github.com/<your-username>/ragbench.git
+git clone https://github.com/Ajithap123/ragbench.git
 cd ragbench
 pip install -e ".[dev]"
 
